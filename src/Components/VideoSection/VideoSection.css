@@ -1,0 +1,83 @@
+.video-section {
+  background: linear-gradient(rgba(26, 35, 64, 0.9), rgba(26, 35, 64, 0.9)), 
+              url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.video-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.video-tag {
+  color: #22c55e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.video-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.video-text {
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.play-button {
+  width: 80px;
+  height: 80px;
+  background: #22c55e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5);
+}
+
+.play-button.hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 15px rgba(34, 197, 94, 0.3);
+}
+
+.play-button svg {
+  color: #fff;
+  font-size: 28px;
+  margin-left: 5px;
+}
+
+@media (max-width: 768px) {
+  .video-section {
+    padding: 60px 0;
+  }
+  
+  .video-title {
+    font-size: 32px;
+  }
+  
+  .play-button {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .play-button svg {
+    font-size: 22px;
+  }
+}

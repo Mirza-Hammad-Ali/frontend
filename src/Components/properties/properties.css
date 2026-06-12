@@ -1,0 +1,86 @@
+.properties-section {
+  padding: 80px 0;
+  background: #f8f9fb;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-tag {
+  color: #22c55e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1a2340;
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  color: #888;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.property-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.tab-btn {
+  padding: 10px 30px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid #22c55e;
+  background: white;
+  color: #22c55e;
+}
+
+.tab-btn.active {
+  background: #22c55e;
+  color: white;
+}
+
+.tab-btn:hover:not(.active) {
+  background: #22c55e20;
+}
+
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .properties-section {
+    padding: 50px 20px;
+  }
+  
+  .section-title {
+    font-size: 28px;
+  }
+  
+  .properties-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .property-tabs {
+    flex-wrap: wrap;
+  }
+}

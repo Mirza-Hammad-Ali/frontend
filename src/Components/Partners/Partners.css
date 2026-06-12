@@ -1,0 +1,44 @@
+.partners {
+  padding: 50px 0;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.partners-grid {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.partner-logo {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ccc;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  letter-spacing: 1px;
+}
+
+.partner-dot {
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .partners-grid {
+    gap: 20px;
+  }
+  
+  .partner-logo {
+    font-size: 14px;
+  }
+}
